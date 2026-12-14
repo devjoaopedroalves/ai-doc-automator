@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-doc-automator"
+version = "1.0.0"
+description = "CLI e pipeline em Python com IA para resumir, classificar, extrair tarefas e organizar documentos automaticamente."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "João Pedro Alves", email = "devjoaopedroalves@users.noreply.github.com"}
+]
+dependencies = []
+
+[project.scripts]
+doc-automator = "doc_automator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
