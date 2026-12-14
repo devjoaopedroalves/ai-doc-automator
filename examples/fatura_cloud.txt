@@ -1,0 +1,7 @@
+Fatura Mensal - Infraestrutura Cloud
+Valor total: R$ 1.840,00
+Vencimento: 20/12/2026
+
+Observações:
+- Validar nota fiscal com o financeiro antes do pagamento.
+- Comparar custo de GPU sob demanda com instância reservada.
